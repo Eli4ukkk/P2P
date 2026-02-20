@@ -1,0 +1,269 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"jsonFile" : "directory-.-Debug-d0094a50bb2071803777.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.5"
+					},
+					"projectIndex" : 0,
+					"source" : "."
+				},
+				{
+					"build" : "src",
+					"childIndexes" : 
+					[
+						2,
+						3,
+						4,
+						5
+					],
+					"jsonFile" : "directory-src-Debug-c94b7c2814d5a21df52c.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.5"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "src",
+					"targetIndexes" : 
+					[
+						9,
+						10,
+						11
+					]
+				},
+				{
+					"build" : "src/protocol",
+					"jsonFile" : "directory-src.protocol-Debug-10e230323f06c318ed74.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.5"
+					},
+					"parentIndex" : 1,
+					"projectIndex" : 0,
+					"source" : "src/protocol",
+					"targetIndexes" : 
+					[
+						12,
+						13,
+						14
+					]
+				},
+				{
+					"build" : "src/network",
+					"jsonFile" : "directory-src.network-Debug-3e33f20a4c8141e0054b.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.5"
+					},
+					"parentIndex" : 1,
+					"projectIndex" : 0,
+					"source" : "src/network",
+					"targetIndexes" : 
+					[
+						6,
+						7,
+						8
+					]
+				},
+				{
+					"build" : "src/core",
+					"jsonFile" : "directory-src.core-Debug-27980f60b5df84566cd6.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.5"
+					},
+					"parentIndex" : 1,
+					"projectIndex" : 0,
+					"source" : "src/core",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				},
+				{
+					"build" : "src/gui",
+					"jsonFile" : "directory-src.gui-Debug-127846aa570c1dd3fdd1.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.5"
+					},
+					"parentIndex" : 1,
+					"projectIndex" : 0,
+					"source" : "src/gui",
+					"targetIndexes" : 
+					[
+						3,
+						4,
+						5
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5
+					],
+					"name" : "NitroShare-Lite",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 4,
+					"id" : "core_module::@0618756b1ff51bca1a0e",
+					"jsonFile" : "target-core_module-Debug-6ae07e2550bf48e32a67.json",
+					"name" : "core_module",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 4,
+					"id" : "core_module_autogen::@0618756b1ff51bca1a0e",
+					"jsonFile" : "target-core_module_autogen-Debug-9dd3ede85c228d1589cd.json",
+					"name" : "core_module_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 4,
+					"id" : "core_module_autogen_timestamp_deps::@0618756b1ff51bca1a0e",
+					"jsonFile" : "target-core_module_autogen_timestamp_deps-Debug-8942eaef2299011a5d50.json",
+					"name" : "core_module_autogen_timestamp_deps",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 5,
+					"id" : "gui_module::@7675e61a69a6135e3026",
+					"jsonFile" : "target-gui_module-Debug-3a46a282077eeb41ed92.json",
+					"name" : "gui_module",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 5,
+					"id" : "gui_module_autogen::@7675e61a69a6135e3026",
+					"jsonFile" : "target-gui_module_autogen-Debug-3d51deaa3c94899e2c5a.json",
+					"name" : "gui_module_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 5,
+					"id" : "gui_module_autogen_timestamp_deps::@7675e61a69a6135e3026",
+					"jsonFile" : "target-gui_module_autogen_timestamp_deps-Debug-eb95c0367a314dbcd69c.json",
+					"name" : "gui_module_autogen_timestamp_deps",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "network_module::@311edf953348ef8fadde",
+					"jsonFile" : "target-network_module-Debug-bc35def8fb5ca5396d2e.json",
+					"name" : "network_module",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "network_module_autogen::@311edf953348ef8fadde",
+					"jsonFile" : "target-network_module_autogen-Debug-b37d7059935f90090ecf.json",
+					"name" : "network_module_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "network_module_autogen_timestamp_deps::@311edf953348ef8fadde",
+					"jsonFile" : "target-network_module_autogen_timestamp_deps-Debug-bfb8343f760d9cc66365.json",
+					"name" : "network_module_autogen_timestamp_deps",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "nitroshare-lite::@145eef247bfb46b6828c",
+					"jsonFile" : "target-nitroshare-lite-Debug-af5f521b44201a91122c.json",
+					"name" : "nitroshare-lite",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "nitroshare-lite_autogen::@145eef247bfb46b6828c",
+					"jsonFile" : "target-nitroshare-lite_autogen-Debug-fd7369aad65dafccd811.json",
+					"name" : "nitroshare-lite_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "nitroshare-lite_autogen_timestamp_deps::@145eef247bfb46b6828c",
+					"jsonFile" : "target-nitroshare-lite_autogen_timestamp_deps-Debug-5266d923f02c853ae8e1.json",
+					"name" : "nitroshare-lite_autogen_timestamp_deps",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "protocol_module::@265c2c6246c6aa3fd761",
+					"jsonFile" : "target-protocol_module-Debug-ec48e4ef5fa3ae0d721f.json",
+					"name" : "protocol_module",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "protocol_module_autogen::@265c2c6246c6aa3fd761",
+					"jsonFile" : "target-protocol_module_autogen-Debug-1576a3afd348d0303c70.json",
+					"name" : "protocol_module_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "protocol_module_autogen_timestamp_deps::@265c2c6246c6aa3fd761",
+					"jsonFile" : "target-protocol_module_autogen_timestamp_deps-Debug-21bdb13109e8b8f83a79.json",
+					"name" : "protocol_module_autogen_timestamp_deps",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "F:/QtCode/NitroShare/NitroShare-Lite/build",
+		"source" : "F:/QtCode/NitroShare/NitroShare-Lite"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}

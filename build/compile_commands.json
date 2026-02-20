@@ -1,0 +1,92 @@
+[
+{
+  "directory": "F:/QtCode/NitroShare/NitroShare-Lite/build",
+  "command": "E:\\qt_5\\Tools\\mingw810_32\\bin\\c++.exe -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_WIDGETS_LIB -IF:/QtCode/NitroShare/NitroShare-Lite/build/src/nitroshare-lite_autogen/include -IF:/QtCode/NitroShare/NitroShare-Lite/src/common -IF:/QtCode/NitroShare/NitroShare-Lite/src/core -IF:/QtCode/NitroShare/NitroShare-Lite/src/gui -IF:/QtCode/NitroShare/NitroShare-Lite/src/network -IF:/QtCode/NitroShare/NitroShare-Lite/src/protocol -isystem E:/qt_5/5.15.2/mingw81_32/include -isystem E:/qt_5/5.15.2/mingw81_32/include/QtNetwork -isystem E:/qt_5/5.15.2/mingw81_32/include/QtCore -isystem E:/qt_5/5.15.2/mingw81_32/./mkspecs/win32-g++ -isystem E:/qt_5/5.15.2/mingw81_32/include/QtWidgets -isystem E:/qt_5/5.15.2/mingw81_32/include/QtGui -isystem E:/qt_5/5.15.2/mingw81_32/include/QtANGLE -DQT_QML_DEBUG -DQT_DECLARATIVE_DEBUG -g -std=gnu++11 -o src\\CMakeFiles\\nitroshare-lite.dir\\nitroshare-lite_autogen\\mocs_compilation.cpp.obj -c F:\\QtCode\\NitroShare\\NitroShare-Lite\\build\\src\\nitroshare-lite_autogen\\mocs_compilation.cpp",
+  "file": "F:\\QtCode\\NitroShare\\NitroShare-Lite\\build\\src\\nitroshare-lite_autogen\\mocs_compilation.cpp",
+  "output": "src\\CMakeFiles\\nitroshare-lite.dir\\nitroshare-lite_autogen\\mocs_compilation.cpp.obj"
+},
+{
+  "directory": "F:/QtCode/NitroShare/NitroShare-Lite/build",
+  "command": "E:\\qt_5\\Tools\\mingw810_32\\bin\\c++.exe -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_WIDGETS_LIB -IF:/QtCode/NitroShare/NitroShare-Lite/build/src/nitroshare-lite_autogen/include -IF:/QtCode/NitroShare/NitroShare-Lite/src/common -IF:/QtCode/NitroShare/NitroShare-Lite/src/core -IF:/QtCode/NitroShare/NitroShare-Lite/src/gui -IF:/QtCode/NitroShare/NitroShare-Lite/src/network -IF:/QtCode/NitroShare/NitroShare-Lite/src/protocol -isystem E:/qt_5/5.15.2/mingw81_32/include -isystem E:/qt_5/5.15.2/mingw81_32/include/QtNetwork -isystem E:/qt_5/5.15.2/mingw81_32/include/QtCore -isystem E:/qt_5/5.15.2/mingw81_32/./mkspecs/win32-g++ -isystem E:/qt_5/5.15.2/mingw81_32/include/QtWidgets -isystem E:/qt_5/5.15.2/mingw81_32/include/QtGui -isystem E:/qt_5/5.15.2/mingw81_32/include/QtANGLE -DQT_QML_DEBUG -DQT_DECLARATIVE_DEBUG -g -std=gnu++11 -o src\\CMakeFiles\\nitroshare-lite.dir\\main.cpp.obj -c F:\\QtCode\\NitroShare\\NitroShare-Lite\\src\\main.cpp",
+  "file": "F:\\QtCode\\NitroShare\\NitroShare-Lite\\src\\main.cpp",
+  "output": "src\\CMakeFiles\\nitroshare-lite.dir\\main.cpp.obj"
+},
+{
+  "directory": "F:/QtCode/NitroShare/NitroShare-Lite/build",
+  "command": "E:\\qt_5\\Tools\\mingw810_32\\bin\\c++.exe -DQT_CORE_LIB -DQT_NETWORK_LIB -IF:/QtCode/NitroShare/NitroShare-Lite/build/src/protocol/protocol_module_autogen/include -IF:/QtCode/NitroShare/NitroShare-Lite/src/common -IF:/QtCode/NitroShare/NitroShare-Lite/src/core -IF:/QtCode/NitroShare/NitroShare-Lite/src/gui -IF:/QtCode/NitroShare/NitroShare-Lite/src/network -IF:/QtCode/NitroShare/NitroShare-Lite/src/protocol -isystem E:/qt_5/5.15.2/mingw81_32/include -isystem E:/qt_5/5.15.2/mingw81_32/include/QtCore -isystem E:/qt_5/5.15.2/mingw81_32/./mkspecs/win32-g++ -isystem E:/qt_5/5.15.2/mingw81_32/include/QtNetwork -DQT_QML_DEBUG -DQT_DECLARATIVE_DEBUG -g -std=gnu++11 -o src\\protocol\\CMakeFiles\\protocol_module.dir\\protocol_module_autogen\\mocs_compilation.cpp.obj -c F:\\QtCode\\NitroShare\\NitroShare-Lite\\build\\src\\protocol\\protocol_module_autogen\\mocs_compilation.cpp",
+  "file": "F:\\QtCode\\NitroShare\\NitroShare-Lite\\build\\src\\protocol\\protocol_module_autogen\\mocs_compilation.cpp",
+  "output": "src\\protocol\\CMakeFiles\\protocol_module.dir\\protocol_module_autogen\\mocs_compilation.cpp.obj"
+},
+{
+  "directory": "F:/QtCode/NitroShare/NitroShare-Lite/build",
+  "command": "E:\\qt_5\\Tools\\mingw810_32\\bin\\c++.exe -DQT_CORE_LIB -DQT_NETWORK_LIB -IF:/QtCode/NitroShare/NitroShare-Lite/build/src/protocol/protocol_module_autogen/include -IF:/QtCode/NitroShare/NitroShare-Lite/src/common -IF:/QtCode/NitroShare/NitroShare-Lite/src/core -IF:/QtCode/NitroShare/NitroShare-Lite/src/gui -IF:/QtCode/NitroShare/NitroShare-Lite/src/network -IF:/QtCode/NitroShare/NitroShare-Lite/src/protocol -isystem E:/qt_5/5.15.2/mingw81_32/include -isystem E:/qt_5/5.15.2/mingw81_32/include/QtCore -isystem E:/qt_5/5.15.2/mingw81_32/./mkspecs/win32-g++ -isystem E:/qt_5/5.15.2/mingw81_32/include/QtNetwork -DQT_QML_DEBUG -DQT_DECLARATIVE_DEBUG -g -std=gnu++11 -o src\\protocol\\CMakeFiles\\protocol_module.dir\\packet.cpp.obj -c F:\\QtCode\\NitroShare\\NitroShare-Lite\\src\\protocol\\packet.cpp",
+  "file": "F:\\QtCode\\NitroShare\\NitroShare-Lite\\src\\protocol\\packet.cpp",
+  "output": "src\\protocol\\CMakeFiles\\protocol_module.dir\\packet.cpp.obj"
+},
+{
+  "directory": "F:/QtCode/NitroShare/NitroShare-Lite/build",
+  "command": "E:\\qt_5\\Tools\\mingw810_32\\bin\\c++.exe -DQT_CORE_LIB -DQT_NETWORK_LIB -IF:/QtCode/NitroShare/NitroShare-Lite/build/src/protocol/protocol_module_autogen/include -IF:/QtCode/NitroShare/NitroShare-Lite/src/common -IF:/QtCode/NitroShare/NitroShare-Lite/src/core -IF:/QtCode/NitroShare/NitroShare-Lite/src/gui -IF:/QtCode/NitroShare/NitroShare-Lite/src/network -IF:/QtCode/NitroShare/NitroShare-Lite/src/protocol -isystem E:/qt_5/5.15.2/mingw81_32/include -isystem E:/qt_5/5.15.2/mingw81_32/include/QtCore -isystem E:/qt_5/5.15.2/mingw81_32/./mkspecs/win32-g++ -isystem E:/qt_5/5.15.2/mingw81_32/include/QtNetwork -DQT_QML_DEBUG -DQT_DECLARATIVE_DEBUG -g -std=gnu++11 -o src\\protocol\\CMakeFiles\\protocol_module.dir\\bundle.cpp.obj -c F:\\QtCode\\NitroShare\\NitroShare-Lite\\src\\protocol\\bundle.cpp",
+  "file": "F:\\QtCode\\NitroShare\\NitroShare-Lite\\src\\protocol\\bundle.cpp",
+  "output": "src\\protocol\\CMakeFiles\\protocol_module.dir\\bundle.cpp.obj"
+},
+{
+  "directory": "F:/QtCode/NitroShare/NitroShare-Lite/build",
+  "command": "E:\\qt_5\\Tools\\mingw810_32\\bin\\c++.exe -DQT_CORE_LIB -DQT_NETWORK_LIB -IF:/QtCode/NitroShare/NitroShare-Lite/build/src/network/network_module_autogen/include -IF:/QtCode/NitroShare/NitroShare-Lite/src/common -IF:/QtCode/NitroShare/NitroShare-Lite/src/core -IF:/QtCode/NitroShare/NitroShare-Lite/src/gui -IF:/QtCode/NitroShare/NitroShare-Lite/src/network -IF:/QtCode/NitroShare/NitroShare-Lite/src/protocol -isystem E:/qt_5/5.15.2/mingw81_32/include -isystem E:/qt_5/5.15.2/mingw81_32/include/QtCore -isystem E:/qt_5/5.15.2/mingw81_32/./mkspecs/win32-g++ -isystem E:/qt_5/5.15.2/mingw81_32/include/QtNetwork -DQT_QML_DEBUG -DQT_DECLARATIVE_DEBUG -g -std=gnu++11 -o src\\network\\CMakeFiles\\network_module.dir\\network_module_autogen\\mocs_compilation.cpp.obj -c F:\\QtCode\\NitroShare\\NitroShare-Lite\\build\\src\\network\\network_module_autogen\\mocs_compilation.cpp",
+  "file": "F:\\QtCode\\NitroShare\\NitroShare-Lite\\build\\src\\network\\network_module_autogen\\mocs_compilation.cpp",
+  "output": "src\\network\\CMakeFiles\\network_module.dir\\network_module_autogen\\mocs_compilation.cpp.obj"
+},
+{
+  "directory": "F:/QtCode/NitroShare/NitroShare-Lite/build",
+  "command": "E:\\qt_5\\Tools\\mingw810_32\\bin\\c++.exe -DQT_CORE_LIB -DQT_NETWORK_LIB -IF:/QtCode/NitroShare/NitroShare-Lite/build/src/network/network_module_autogen/include -IF:/QtCode/NitroShare/NitroShare-Lite/src/common -IF:/QtCode/NitroShare/NitroShare-Lite/src/core -IF:/QtCode/NitroShare/NitroShare-Lite/src/gui -IF:/QtCode/NitroShare/NitroShare-Lite/src/network -IF:/QtCode/NitroShare/NitroShare-Lite/src/protocol -isystem E:/qt_5/5.15.2/mingw81_32/include -isystem E:/qt_5/5.15.2/mingw81_32/include/QtCore -isystem E:/qt_5/5.15.2/mingw81_32/./mkspecs/win32-g++ -isystem E:/qt_5/5.15.2/mingw81_32/include/QtNetwork -DQT_QML_DEBUG -DQT_DECLARATIVE_DEBUG -g -std=gnu++11 -o src\\network\\CMakeFiles\\network_module.dir\\fileserver.cpp.obj -c F:\\QtCode\\NitroShare\\NitroShare-Lite\\src\\network\\fileserver.cpp",
+  "file": "F:\\QtCode\\NitroShare\\NitroShare-Lite\\src\\network\\fileserver.cpp",
+  "output": "src\\network\\CMakeFiles\\network_module.dir\\fileserver.cpp.obj"
+},
+{
+  "directory": "F:/QtCode/NitroShare/NitroShare-Lite/build",
+  "command": "E:\\qt_5\\Tools\\mingw810_32\\bin\\c++.exe -DQT_CORE_LIB -DQT_NETWORK_LIB -IF:/QtCode/NitroShare/NitroShare-Lite/build/src/network/network_module_autogen/include -IF:/QtCode/NitroShare/NitroShare-Lite/src/common -IF:/QtCode/NitroShare/NitroShare-Lite/src/core -IF:/QtCode/NitroShare/NitroShare-Lite/src/gui -IF:/QtCode/NitroShare/NitroShare-Lite/src/network -IF:/QtCode/NitroShare/NitroShare-Lite/src/protocol -isystem E:/qt_5/5.15.2/mingw81_32/include -isystem E:/qt_5/5.15.2/mingw81_32/include/QtCore -isystem E:/qt_5/5.15.2/mingw81_32/./mkspecs/win32-g++ -isystem E:/qt_5/5.15.2/mingw81_32/include/QtNetwork -DQT_QML_DEBUG -DQT_DECLARATIVE_DEBUG -g -std=gnu++11 -o src\\network\\CMakeFiles\\network_module.dir\\filesender.cpp.obj -c F:\\QtCode\\NitroShare\\NitroShare-Lite\\src\\network\\filesender.cpp",
+  "file": "F:\\QtCode\\NitroShare\\NitroShare-Lite\\src\\network\\filesender.cpp",
+  "output": "src\\network\\CMakeFiles\\network_module.dir\\filesender.cpp.obj"
+},
+{
+  "directory": "F:/QtCode/NitroShare/NitroShare-Lite/build",
+  "command": "E:\\qt_5\\Tools\\mingw810_32\\bin\\c++.exe -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_WIDGETS_LIB -IF:/QtCode/NitroShare/NitroShare-Lite/build/src/core/core_module_autogen/include -IF:/QtCode/NitroShare/NitroShare-Lite/src/common -IF:/QtCode/NitroShare/NitroShare-Lite/src/core -IF:/QtCode/NitroShare/NitroShare-Lite/src/gui -IF:/QtCode/NitroShare/NitroShare-Lite/src/network -IF:/QtCode/NitroShare/NitroShare-Lite/src/protocol -isystem E:/qt_5/5.15.2/mingw81_32/include -isystem E:/qt_5/5.15.2/mingw81_32/include/QtNetwork -isystem E:/qt_5/5.15.2/mingw81_32/include/QtCore -isystem E:/qt_5/5.15.2/mingw81_32/./mkspecs/win32-g++ -isystem E:/qt_5/5.15.2/mingw81_32/include/QtGui -isystem E:/qt_5/5.15.2/mingw81_32/include/QtANGLE -isystem E:/qt_5/5.15.2/mingw81_32/include/QtWidgets -DQT_QML_DEBUG -DQT_DECLARATIVE_DEBUG -g -std=gnu++11 -o src\\core\\CMakeFiles\\core_module.dir\\core_module_autogen\\mocs_compilation.cpp.obj -c F:\\QtCode\\NitroShare\\NitroShare-Lite\\build\\src\\core\\core_module_autogen\\mocs_compilation.cpp",
+  "file": "F:\\QtCode\\NitroShare\\NitroShare-Lite\\build\\src\\core\\core_module_autogen\\mocs_compilation.cpp",
+  "output": "src\\core\\CMakeFiles\\core_module.dir\\core_module_autogen\\mocs_compilation.cpp.obj"
+},
+{
+  "directory": "F:/QtCode/NitroShare/NitroShare-Lite/build",
+  "command": "E:\\qt_5\\Tools\\mingw810_32\\bin\\c++.exe -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_WIDGETS_LIB -IF:/QtCode/NitroShare/NitroShare-Lite/build/src/core/core_module_autogen/include -IF:/QtCode/NitroShare/NitroShare-Lite/src/common -IF:/QtCode/NitroShare/NitroShare-Lite/src/core -IF:/QtCode/NitroShare/NitroShare-Lite/src/gui -IF:/QtCode/NitroShare/NitroShare-Lite/src/network -IF:/QtCode/NitroShare/NitroShare-Lite/src/protocol -isystem E:/qt_5/5.15.2/mingw81_32/include -isystem E:/qt_5/5.15.2/mingw81_32/include/QtNetwork -isystem E:/qt_5/5.15.2/mingw81_32/include/QtCore -isystem E:/qt_5/5.15.2/mingw81_32/./mkspecs/win32-g++ -isystem E:/qt_5/5.15.2/mingw81_32/include/QtGui -isystem E:/qt_5/5.15.2/mingw81_32/include/QtANGLE -isystem E:/qt_5/5.15.2/mingw81_32/include/QtWidgets -DQT_QML_DEBUG -DQT_DECLARATIVE_DEBUG -g -std=gnu++11 -o src\\core\\CMakeFiles\\core_module.dir\\devicediscovery.cpp.obj -c F:\\QtCode\\NitroShare\\NitroShare-Lite\\src\\core\\devicediscovery.cpp",
+  "file": "F:\\QtCode\\NitroShare\\NitroShare-Lite\\src\\core\\devicediscovery.cpp",
+  "output": "src\\core\\CMakeFiles\\core_module.dir\\devicediscovery.cpp.obj"
+},
+{
+  "directory": "F:/QtCode/NitroShare/NitroShare-Lite/build",
+  "command": "E:\\qt_5\\Tools\\mingw810_32\\bin\\c++.exe -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_WIDGETS_LIB -IF:/QtCode/NitroShare/NitroShare-Lite/build/src/core/core_module_autogen/include -IF:/QtCode/NitroShare/NitroShare-Lite/src/common -IF:/QtCode/NitroShare/NitroShare-Lite/src/core -IF:/QtCode/NitroShare/NitroShare-Lite/src/gui -IF:/QtCode/NitroShare/NitroShare-Lite/src/network -IF:/QtCode/NitroShare/NitroShare-Lite/src/protocol -isystem E:/qt_5/5.15.2/mingw81_32/include -isystem E:/qt_5/5.15.2/mingw81_32/include/QtNetwork -isystem E:/qt_5/5.15.2/mingw81_32/include/QtCore -isystem E:/qt_5/5.15.2/mingw81_32/./mkspecs/win32-g++ -isystem E:/qt_5/5.15.2/mingw81_32/include/QtGui -isystem E:/qt_5/5.15.2/mingw81_32/include/QtANGLE -isystem E:/qt_5/5.15.2/mingw81_32/include/QtWidgets -DQT_QML_DEBUG -DQT_DECLARATIVE_DEBUG -g -std=gnu++11 -o src\\core\\CMakeFiles\\core_module.dir\\settings.cpp.obj -c F:\\QtCode\\NitroShare\\NitroShare-Lite\\src\\core\\settings.cpp",
+  "file": "F:\\QtCode\\NitroShare\\NitroShare-Lite\\src\\core\\settings.cpp",
+  "output": "src\\core\\CMakeFiles\\core_module.dir\\settings.cpp.obj"
+},
+{
+  "directory": "F:/QtCode/NitroShare/NitroShare-Lite/build",
+  "command": "E:\\qt_5\\Tools\\mingw810_32\\bin\\c++.exe -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_WIDGETS_LIB -IF:/QtCode/NitroShare/NitroShare-Lite/build/src/core/core_module_autogen/include -IF:/QtCode/NitroShare/NitroShare-Lite/src/common -IF:/QtCode/NitroShare/NitroShare-Lite/src/core -IF:/QtCode/NitroShare/NitroShare-Lite/src/gui -IF:/QtCode/NitroShare/NitroShare-Lite/src/network -IF:/QtCode/NitroShare/NitroShare-Lite/src/protocol -isystem E:/qt_5/5.15.2/mingw81_32/include -isystem E:/qt_5/5.15.2/mingw81_32/include/QtNetwork -isystem E:/qt_5/5.15.2/mingw81_32/include/QtCore -isystem E:/qt_5/5.15.2/mingw81_32/./mkspecs/win32-g++ -isystem E:/qt_5/5.15.2/mingw81_32/include/QtGui -isystem E:/qt_5/5.15.2/mingw81_32/include/QtANGLE -isystem E:/qt_5/5.15.2/mingw81_32/include/QtWidgets -DQT_QML_DEBUG -DQT_DECLARATIVE_DEBUG -g -std=gnu++11 -o src\\core\\CMakeFiles\\core_module.dir\\transfermanager.cpp.obj -c F:\\QtCode\\NitroShare\\NitroShare-Lite\\src\\core\\transfermanager.cpp",
+  "file": "F:\\QtCode\\NitroShare\\NitroShare-Lite\\src\\core\\transfermanager.cpp",
+  "output": "src\\core\\CMakeFiles\\core_module.dir\\transfermanager.cpp.obj"
+},
+{
+  "directory": "F:/QtCode/NitroShare/NitroShare-Lite/build",
+  "command": "E:\\qt_5\\Tools\\mingw810_32\\bin\\c++.exe -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_WIDGETS_LIB -IF:/QtCode/NitroShare/NitroShare-Lite/build/src/gui/gui_module_autogen/include -IF:/QtCode/NitroShare/NitroShare-Lite/src/common -IF:/QtCode/NitroShare/NitroShare-Lite/src/core -IF:/QtCode/NitroShare/NitroShare-Lite/src/gui -IF:/QtCode/NitroShare/NitroShare-Lite/src/network -IF:/QtCode/NitroShare/NitroShare-Lite/src/protocol -isystem E:/qt_5/5.15.2/mingw81_32/include -isystem E:/qt_5/5.15.2/mingw81_32/include/QtCore -isystem E:/qt_5/5.15.2/mingw81_32/./mkspecs/win32-g++ -isystem E:/qt_5/5.15.2/mingw81_32/include/QtNetwork -isystem E:/qt_5/5.15.2/mingw81_32/include/QtWidgets -isystem E:/qt_5/5.15.2/mingw81_32/include/QtGui -isystem E:/qt_5/5.15.2/mingw81_32/include/QtANGLE -DQT_QML_DEBUG -DQT_DECLARATIVE_DEBUG -g -std=gnu++11 -o src\\gui\\CMakeFiles\\gui_module.dir\\gui_module_autogen\\mocs_compilation.cpp.obj -c F:\\QtCode\\NitroShare\\NitroShare-Lite\\build\\src\\gui\\gui_module_autogen\\mocs_compilation.cpp",
+  "file": "F:\\QtCode\\NitroShare\\NitroShare-Lite\\build\\src\\gui\\gui_module_autogen\\mocs_compilation.cpp",
+  "output": "src\\gui\\CMakeFiles\\gui_module.dir\\gui_module_autogen\\mocs_compilation.cpp.obj"
+},
+{
+  "directory": "F:/QtCode/NitroShare/NitroShare-Lite/build",
+  "command": "E:\\qt_5\\Tools\\mingw810_32\\bin\\c++.exe -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_WIDGETS_LIB -IF:/QtCode/NitroShare/NitroShare-Lite/build/src/gui/gui_module_autogen/include -IF:/QtCode/NitroShare/NitroShare-Lite/src/common -IF:/QtCode/NitroShare/NitroShare-Lite/src/core -IF:/QtCode/NitroShare/NitroShare-Lite/src/gui -IF:/QtCode/NitroShare/NitroShare-Lite/src/network -IF:/QtCode/NitroShare/NitroShare-Lite/src/protocol -isystem E:/qt_5/5.15.2/mingw81_32/include -isystem E:/qt_5/5.15.2/mingw81_32/include/QtCore -isystem E:/qt_5/5.15.2/mingw81_32/./mkspecs/win32-g++ -isystem E:/qt_5/5.15.2/mingw81_32/include/QtNetwork -isystem E:/qt_5/5.15.2/mingw81_32/include/QtWidgets -isystem E:/qt_5/5.15.2/mingw81_32/include/QtGui -isystem E:/qt_5/5.15.2/mingw81_32/include/QtANGLE -DQT_QML_DEBUG -DQT_DECLARATIVE_DEBUG -g -std=gnu++11 -o src\\gui\\CMakeFiles\\gui_module.dir\\trayicon.cpp.obj -c F:\\QtCode\\NitroShare\\NitroShare-Lite\\src\\gui\\trayicon.cpp",
+  "file": "F:\\QtCode\\NitroShare\\NitroShare-Lite\\src\\gui\\trayicon.cpp",
+  "output": "src\\gui\\CMakeFiles\\gui_module.dir\\trayicon.cpp.obj"
+},
+{
+  "directory": "F:/QtCode/NitroShare/NitroShare-Lite/build",
+  "command": "E:\\qt_5\\Tools\\mingw810_32\\bin\\c++.exe -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_WIDGETS_LIB -IF:/QtCode/NitroShare/NitroShare-Lite/build/src/gui/gui_module_autogen/include -IF:/QtCode/NitroShare/NitroShare-Lite/src/common -IF:/QtCode/NitroShare/NitroShare-Lite/src/core -IF:/QtCode/NitroShare/NitroShare-Lite/src/gui -IF:/QtCode/NitroShare/NitroShare-Lite/src/network -IF:/QtCode/NitroShare/NitroShare-Lite/src/protocol -isystem E:/qt_5/5.15.2/mingw81_32/include -isystem E:/qt_5/5.15.2/mingw81_32/include/QtCore -isystem E:/qt_5/5.15.2/mingw81_32/./mkspecs/win32-g++ -isystem E:/qt_5/5.15.2/mingw81_32/include/QtNetwork -isystem E:/qt_5/5.15.2/mingw81_32/include/QtWidgets -isystem E:/qt_5/5.15.2/mingw81_32/include/QtGui -isystem E:/qt_5/5.15.2/mingw81_32/include/QtANGLE -DQT_QML_DEBUG -DQT_DECLARATIVE_DEBUG -g -std=gnu++11 -o src\\gui\\CMakeFiles\\gui_module.dir\\transferwindow.cpp.obj -c F:\\QtCode\\NitroShare\\NitroShare-Lite\\src\\gui\\transferwindow.cpp",
+  "file": "F:\\QtCode\\NitroShare\\NitroShare-Lite\\src\\gui\\transferwindow.cpp",
+  "output": "src\\gui\\CMakeFiles\\gui_module.dir\\transferwindow.cpp.obj"
+}
+]

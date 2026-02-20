@@ -1,0 +1,91 @@
+{
+	"kind" : "toolchains",
+	"toolchains" : 
+	[
+		{
+			"compiler" : 
+			{
+				"id" : "GNU",
+				"implicit" : 
+				{
+					"includeDirectories" : 
+					[
+						"E:/qt_5/Tools/mingw810_32/lib/gcc/i686-w64-mingw32/8.1.0/include/c++",
+						"E:/qt_5/Tools/mingw810_32/lib/gcc/i686-w64-mingw32/8.1.0/include/c++/i686-w64-mingw32",
+						"E:/qt_5/Tools/mingw810_32/lib/gcc/i686-w64-mingw32/8.1.0/include/c++/backward",
+						"E:/qt_5/Tools/mingw810_32/lib/gcc/i686-w64-mingw32/8.1.0/include",
+						"E:/qt_5/Tools/mingw810_32/lib/gcc/i686-w64-mingw32/8.1.0/include-fixed",
+						"E:/qt_5/Tools/mingw810_32/i686-w64-mingw32/include"
+					],
+					"linkDirectories" : 
+					[
+						"E:/qt_5/Tools/mingw810_32/lib/gcc/i686-w64-mingw32/8.1.0",
+						"E:/qt_5/Tools/mingw810_32/lib/gcc",
+						"E:/qt_5/Tools/mingw810_32/i686-w64-mingw32/lib",
+						"E:/qt_5/Tools/mingw810_32/lib"
+					],
+					"linkFrameworkDirectories" : [],
+					"linkLibraries" : 
+					[
+						"stdc++",
+						"mingw32",
+						"gcc_s",
+						"gcc",
+						"moldname",
+						"mingwex",
+						"pthread",
+						"advapi32",
+						"shell32",
+						"user32",
+						"kernel32",
+						"iconv",
+						"mingw32",
+						"gcc_s",
+						"gcc",
+						"moldname",
+						"mingwex"
+					]
+				},
+				"path" : "E:/qt_5/Tools/mingw810_32/bin/c++.exe",
+				"version" : "8.1.0"
+			},
+			"language" : "CXX",
+			"sourceFileExtensions" : 
+			[
+				"C",
+				"M",
+				"c++",
+				"cc",
+				"cpp",
+				"cxx",
+				"m",
+				"mm",
+				"mpp",
+				"CPP",
+				"ixx",
+				"cppm",
+				"ccm",
+				"cxxm",
+				"c++m"
+			]
+		},
+		{
+			"compiler" : 
+			{
+				"implicit" : {},
+				"path" : "E:/qt_5/Tools/mingw810_32/bin/windres.exe"
+			},
+			"language" : "RC",
+			"sourceFileExtensions" : 
+			[
+				"rc",
+				"RC"
+			]
+		}
+	],
+	"version" : 
+	{
+		"major" : 1,
+		"minor" : 0
+	}
+}
