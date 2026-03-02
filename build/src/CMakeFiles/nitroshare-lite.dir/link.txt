@@ -1,3 +1,0 @@
-E:\qt\Tools\CMake_64\bin\cmake.exe -E rm -f CMakeFiles\nitroshare-lite.dir/objects.a
-E:\qt_5\Tools\mingw810_32\bin\ar.exe qc CMakeFiles\nitroshare-lite.dir/objects.a @CMakeFiles\nitroshare-lite.dir\objects1.rsp
-E:\qt_5\Tools\mingw810_32\bin\g++.exe -g -Wl,--whole-archive CMakeFiles\nitroshare-lite.dir/objects.a -Wl,--no-whole-archive -o nitroshare-lite.exe -Wl,--out-implib,libnitroshare-lite.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\nitroshare-lite.dir\linkLibs.rsp

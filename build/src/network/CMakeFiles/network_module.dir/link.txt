@@ -1,2 +1,0 @@
-E:\qt_5\Tools\mingw810_32\bin\ar.exe qc libnetwork_module.a CMakeFiles/network_module.dir/network_module_autogen/mocs_compilation.cpp.obj CMakeFiles/network_module.dir/fileserver.cpp.obj CMakeFiles/network_module.dir/filesender.cpp.obj
-E:\qt_5\Tools\mingw810_32\bin\ranlib.exe libnetwork_module.a

@@ -1,7 +1,0 @@
-protocol_module_autogen/timestamp: \
-	F:/QtCode/NitroShare/P2P/src/protocol/CMakeLists.txt \
-	F:/QtCode/NitroShare/P2P/src/protocol/bundle.cpp \
-	F:/QtCode/NitroShare/P2P/src/protocol/bundle.h \
-	F:/QtCode/NitroShare/P2P/src/protocol/packet.cpp \
-	F:/QtCode/NitroShare/P2P/src/protocol/packet.h \
-	E:/qt/Tools/CMake_64/bin/cmake.exe
