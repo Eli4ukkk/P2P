@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 #include <QHBoxLayout>
 #include <QListWidgetItem>
 #include <QFileInfo>
@@ -58,26 +59,66 @@ void TransferWindow::ensureTaskRow(const QString& filename, qint64 totalSize)
 
     taskItems_[filename] = item;
     taskBars_[filename]  = bar;
+=======
+#include "transferwindow.h"
+
+TransferWindow::TransferWindow(QWidget *parent) : QWidget(parent)
+{
+    this -> setWindowTitle("NitroShare - 传输进度");
+    this -> setFixedSize(350, 120);
+
+    QVBoxLayout* layout = new QVBoxLayout(this);
+
+    filenameLabel_ = new QLabel("等待传输...", this);
+    layout->addWidget(filenameLabel_);
+
+    progressBar_ = new QProgressBar(this);
+    progressBar_->setRange(0, 100);
+    progressBar_->setValue(0);
+    layout->addWidget(progressBar_);
+
+    infoLabel_ = new QLabel("", this);
+    layout->addWidget(infoLabel_);
+>>>>>>> bac5a55273b403bb62cfcbd1266bc284c39aeae1
 }
 
 void TransferWindow::showTransferStarted(const QString& filename, qint64 totalSize)
 {
+<<<<<<< HEAD
     show();
     activateWindow();
     autoCloseTimer_->stop();
     ensureTaskRow(filename, totalSize);
+=======
+    show(); // 自动弹出窗口
+    activateWindow(); 
+    
+    filenameLabel_->setText("正在传输: " + filename);
+    progressBar_->setValue(0);
+    
+    double mbSize = totalSize / 1024.0 / 1024.0;
+    infoLabel_->setText(QString("总大小: %1 MB").arg(mbSize, 0, 'f', 2));
+>>>>>>> bac5a55273b403bb62cfcbd1266bc284c39aeae1
 }
 
 void TransferWindow::updateProgress(const QString& filename, qint64 bytesTransferred, qint64 totalSize)
 {
+<<<<<<< HEAD
     ensureTaskRow(filename, totalSize);
     if (taskBars_.contains(filename) && totalSize > 0) {
         taskBars_[filename]->setValue(static_cast<int>(bytesTransferred * 100 / totalSize));
+=======
+    Q_UNUSED(filename);
+    if (totalSize > 0) {
+        int percent = (bytesTransferred * 100) / totalSize;
+        progressBar_->setValue(percent);
+>>>>>>> bac5a55273b403bb62cfcbd1266bc284c39aeae1
     }
 }
 
 void TransferWindow::showTransferFinished(const QString& filename)
 {
+<<<<<<< HEAD
     ensureTaskRow(filename);
     if (taskBars_.contains(filename)) {
         taskBars_[filename]->setValue(100);
@@ -113,3 +154,8 @@ void TransferWindow::tryAutoClose()
         taskBars_.clear();
     }
 }
+=======
+    filenameLabel_->setText("✅ 传输完成: " + filename);
+    progressBar_->setValue(100);
+}
+>>>>>>> bac5a55273b403bb62cfcbd1266bc284c39aeae1

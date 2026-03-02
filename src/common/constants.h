@@ -1,9 +1,15 @@
+<<<<<<< HEAD
 #ifndef CONSTANTS_H
 #define CONSTANTS_H
+=======
+#ifndef CONTANTS_H
+#define CONTANTS_H
+>>>>>>> bac5a55273b403bb62cfcbd1266bc284c39aeae1
 
 #include <QtGlobal>
 
 namespace Constants
+<<<<<<< HEAD
 {
     // 网络端口
     const quint16 TCP_PORT  = 12345;
@@ -22,3 +28,13 @@ namespace Constants
 }
 
 #endif // CONSTANTS_H
+=======
+{ 
+    const quint16 TCP_PORT = 12345;
+    const quint16 UDP_PORT = 40816;
+    const int PROTOCOL_VERSION = 1; 
+    static constexpr const char* PROTOCOL_NAME = "PIMP";
+};
+
+#endif //CONTANTS_H
+>>>>>>> bac5a55273b403bb62cfcbd1266bc284c39aeae1

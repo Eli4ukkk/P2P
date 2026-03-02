@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 /*
  * TransferWindow：传输进度窗口。
  *
@@ -6,6 +7,15 @@
  *  - 新增错误提示（红色行）
  *  - 传输完成 3s 后自动关闭窗口（可选）
  */
+=======
+/* 
+优化，提供窗口，进度条。
+接口为构造函数TransferWindow()。
+通过信号来激活功能(函数)。
+
+调用Qt窗口库，提供窗口，进度条。
+*/
+>>>>>>> bac5a55273b403bb62cfcbd1266bc284c39aeae1
 #ifndef TRANSFERWINDOW_H
 #define TRANSFERWINDOW_H
 
@@ -13,14 +23,18 @@
 #include <QProgressBar>
 #include <QLabel>
 #include <QVBoxLayout>
+<<<<<<< HEAD
 #include <QListWidget>
 #include <QTimer>
 #include <QHash>
+=======
+>>>>>>> bac5a55273b403bb62cfcbd1266bc284c39aeae1
 
 class TransferWindow : public QWidget
 {
     Q_OBJECT
 public:
+<<<<<<< HEAD
     explicit TransferWindow(QWidget* parent = nullptr);
 
 public slots:
@@ -43,3 +57,20 @@ private:
 };
 
 #endif // TRANSFERWINDOW_H
+=======
+    explicit TransferWindow(QWidget *parent = nullptr);
+
+public slots:
+    // 准备接收来自大管家的三个信号
+    void showTransferStarted(const QString& filename, qint64 totalSize);
+    void updateProgress(const QString& filename, qint64 bytesTransferred, qint64 totalSize);
+    void showTransferFinished(const QString& filename);
+
+private:
+    QLabel* filenameLabel_;
+    QProgressBar* progressBar_;
+    QLabel* infoLabel_;
+};
+
+#endif // TRANSFERWINDOW_H
+>>>>>>> bac5a55273b403bb62cfcbd1266bc284c39aeae1
