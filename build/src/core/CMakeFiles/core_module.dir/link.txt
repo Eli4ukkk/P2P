@@ -1,0 +1,2 @@
+E:\qt_5\Tools\mingw810_32\bin\ar.exe qc libcore_module.a CMakeFiles/core_module.dir/core_module_autogen/mocs_compilation.cpp.obj CMakeFiles/core_module.dir/devicediscovery.cpp.obj CMakeFiles/core_module.dir/settings.cpp.obj CMakeFiles/core_module.dir/transfermanager.cpp.obj
+E:\qt_5\Tools\mingw810_32\bin\ranlib.exe libcore_module.a

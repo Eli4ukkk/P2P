@@ -1,0 +1,101 @@
+{
+	"AUTOGEN_COMMAND_LINE_LENGTH_MAX" : 32000,
+	"BUILD_DIR" : "F:/QtCode/NitroShare/P2P/build/src/gui/gui_module_autogen",
+	"CMAKE_BINARY_DIR" : "F:/QtCode/NitroShare/P2P/build",
+	"CMAKE_CURRENT_BINARY_DIR" : "F:/QtCode/NitroShare/P2P/build/src/gui",
+	"CMAKE_CURRENT_SOURCE_DIR" : "F:/QtCode/NitroShare/P2P/src/gui",
+	"CMAKE_EXECUTABLE" : "E:/qt/Tools/CMake_64/bin/cmake.exe",
+	"CMAKE_LIST_FILES" : [ "F:/QtCode/NitroShare/P2P/src/gui/CMakeLists.txt" ],
+	"CMAKE_SOURCE_DIR" : "F:/QtCode/NitroShare/P2P",
+	"CROSS_CONFIG" : false,
+	"DEP_FILE" : "F:/QtCode/NitroShare/P2P/build/src/gui/gui_module_autogen/deps",
+	"DEP_FILE_RULE_NAME" : "gui_module_autogen/timestamp",
+	"HEADERS" : 
+	[
+		[
+			"F:/QtCode/NitroShare/P2P/src/gui/settingsdialog.h",
+			"MU",
+			"EWIEGA46WW/moc_settingsdialog.cpp",
+			null
+		],
+		[
+			"F:/QtCode/NitroShare/P2P/src/gui/transferwindow.h",
+			"MU",
+			"EWIEGA46WW/moc_transferwindow.cpp",
+			null
+		],
+		[
+			"F:/QtCode/NitroShare/P2P/src/gui/trayicon.h",
+			"MU",
+			"EWIEGA46WW/moc_trayicon.cpp",
+			null
+		]
+	],
+	"HEADER_EXTENSIONS" : [ "h", "hh", "h++", "hm", "hpp", "hxx", "in", "txx" ],
+	"INCLUDE_DIR" : "F:/QtCode/NitroShare/P2P/build/src/gui/gui_module_autogen/include",
+	"MOC_COMPILATION_FILE" : "F:/QtCode/NitroShare/P2P/build/src/gui/gui_module_autogen/mocs_compilation.cpp",
+	"MOC_DEFINITIONS" : [ "QT_CORE_LIB", "QT_GUI_LIB", "QT_NETWORK_LIB", "QT_WIDGETS_LIB" ],
+	"MOC_DEPEND_FILTERS" : 
+	[
+		[
+			"Q_PLUGIN_METADATA",
+			"[\n][ \t]*Q_PLUGIN_METADATA[ \t]*\\([^\\)]*FILE[ \t]*\"([^\"]+)\""
+		]
+	],
+	"MOC_INCLUDES" : 
+	[
+		"F:/QtCode/NitroShare/P2P/src/common",
+		"F:/QtCode/NitroShare/P2P/src/core",
+		"F:/QtCode/NitroShare/P2P/src/gui",
+		"F:/QtCode/NitroShare/P2P/src/network",
+		"F:/QtCode/NitroShare/P2P/src/protocol",
+		"E:/qt_5/5.15.2/mingw81_32/include",
+		"E:/qt_5/5.15.2/mingw81_32/include/QtCore",
+		"E:/qt_5/5.15.2/mingw81_32/mkspecs/win32-g++",
+		"E:/qt_5/5.15.2/mingw81_32/include/QtNetwork",
+		"E:/qt_5/5.15.2/mingw81_32/include/QtWidgets",
+		"E:/qt_5/5.15.2/mingw81_32/include/QtGui",
+		"E:/qt_5/5.15.2/mingw81_32/include/QtANGLE",
+		"E:/qt_5/Tools/mingw810_32/lib/gcc/i686-w64-mingw32/8.1.0/include/c++",
+		"E:/qt_5/Tools/mingw810_32/lib/gcc/i686-w64-mingw32/8.1.0/include/c++/i686-w64-mingw32",
+		"E:/qt_5/Tools/mingw810_32/lib/gcc/i686-w64-mingw32/8.1.0/include/c++/backward",
+		"E:/qt_5/Tools/mingw810_32/lib/gcc/i686-w64-mingw32/8.1.0/include",
+		"E:/qt_5/Tools/mingw810_32/lib/gcc/i686-w64-mingw32/8.1.0/include-fixed",
+		"E:/qt_5/Tools/mingw810_32/i686-w64-mingw32/include"
+	],
+	"MOC_MACRO_NAMES" : [ "Q_OBJECT", "Q_GADGET", "Q_NAMESPACE", "Q_NAMESPACE_EXPORT" ],
+	"MOC_OPTIONS" : [],
+	"MOC_PATH_PREFIX" : false,
+	"MOC_PREDEFS_CMD" : 
+	[
+		"E:/qt_5/Tools/mingw810_32/bin/g++.exe",
+		"-std=gnu++11",
+		"-dM",
+		"-E",
+		"-c",
+		"E:/qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeCXXCompilerABI.cpp"
+	],
+	"MOC_PREDEFS_FILE" : "F:/QtCode/NitroShare/P2P/build/src/gui/gui_module_autogen/moc_predefs.h",
+	"MOC_RELAXED_MODE" : false,
+	"MOC_SKIP" : [],
+	"MULTI_CONFIG" : false,
+	"PARALLEL" : 16,
+	"PARSE_CACHE_FILE" : "F:/QtCode/NitroShare/P2P/build/src/gui/CMakeFiles/gui_module_autogen.dir/ParseCache.txt",
+	"QT_MOC_EXECUTABLE" : "E:/qt_5/5.15.2/mingw81_32/bin/moc.exe",
+	"QT_UIC_EXECUTABLE" : "E:/qt_5/5.15.2/mingw81_32/bin/uic.exe",
+	"QT_VERSION_MAJOR" : 5,
+	"QT_VERSION_MINOR" : 15,
+	"SETTINGS_FILE" : "F:/QtCode/NitroShare/P2P/build/src/gui/CMakeFiles/gui_module_autogen.dir/AutogenUsed.txt",
+	"SOURCES" : 
+	[
+		[ "F:/QtCode/NitroShare/P2P/src/gui/settingsdialog.cpp", "MU", null ],
+		[ "F:/QtCode/NitroShare/P2P/src/gui/transferwindow.cpp", "MU", null ],
+		[ "F:/QtCode/NitroShare/P2P/src/gui/trayicon.cpp", "MU", null ]
+	],
+	"UIC_OPTIONS" : [],
+	"UIC_SEARCH_PATHS" : [],
+	"UIC_SKIP" : [],
+	"UIC_UI_FILES" : [],
+	"USE_BETTER_GRAPH" : false,
+	"VERBOSITY" : 0
+}

@@ -1,0 +1,2 @@
+E:\qt_5\Tools\mingw810_32\bin\ar.exe qc libprotocol_module.a CMakeFiles/protocol_module.dir/protocol_module_autogen/mocs_compilation.cpp.obj CMakeFiles/protocol_module.dir/packet.cpp.obj CMakeFiles/protocol_module.dir/bundle.cpp.obj
+E:\qt_5\Tools\mingw810_32\bin\ranlib.exe libprotocol_module.a

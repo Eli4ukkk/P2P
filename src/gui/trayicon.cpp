@@ -1,0 +1,153 @@
+#include <QApplication>
+#include <QFileDialog>
+#include <QInputDialog>
+#include <QMessageBox>
+#include <QDesktopServices>
+#include <QUrl>
+#include <QDebug>
+#include <QStyle>
+
+#include "trayicon.h"
+#include "settings.h"
+
+TrayIcon::TrayIcon(DeviceDiscovery* discovery, TransferManager* transfer, QObject* parent)
+    : QObject(parent),
+      discovery_(discovery),
+      transfer_(transfer),
+      trayIcon_(new QSystemTrayIcon(this)),
+      contextMenu_(new QMenu()),
+      sendMenu_(new QMenu("发送文件/文件夹给..."))
+{
+    trayIcon_->setIcon(QIcon("F:/QtCode/NitroShare/P2P/resources/app.png"));
+    trayIcon_->setToolTip("P2P 传书 - " + Settings::deviceName());
+
+    // 初始化"发送"子菜单占位
+    QAction* emptyAction = new QAction("(暂无设备在线)", sendMenu_);
+    emptyAction->setEnabled(false);
+    sendMenu_->addAction(emptyAction);
+
+    // 组装菜单
+    contextMenu_->addMenu(sendMenu_);
+    contextMenu_->addSeparator();
+
+    QAction* openDirAction = new QAction("📂 打开接收文件夹", contextMenu_);
+    connect(openDirAction, &QAction::triggered, this, &TrayIcon::onOpenDirectoryTriggered);
+    contextMenu_->addAction(openDirAction);
+
+    QAction* renameAction = new QAction("✏️ 修改设备名称", contextMenu_);
+    connect(renameAction, &QAction::triggered, this, &TrayIcon::onRenameDeviceTriggered);
+    contextMenu_->addAction(renameAction);
+
+    contextMenu_->addSeparator();
+
+    QAction* quitAction = new QAction("退出", contextMenu_);
+    connect(quitAction, &QAction::triggered, this, &TrayIcon::onQuitTriggered);
+    contextMenu_->addAction(quitAction);
+
+    trayIcon_->setContextMenu(contextMenu_);
+
+    // 信号连接
+    connect(discovery_, &DeviceDiscovery::deviceListUpdated,
+            this,       &TrayIcon::updateDeviceMenu);
+
+    connect(transfer_,  &TransferManager::transferError,
+            this,       &TrayIcon::onTransferError);
+}
+
+TrayIcon::~TrayIcon()
+{
+    delete contextMenu_;
+}
+
+void TrayIcon::show()
+{
+    trayIcon_->show();
+    qDebug() << "[TrayIcon] 托盘已启动，设备名:" << Settings::deviceName();
+}
+
+void TrayIcon::updateDeviceMenu()
+{
+    sendMenu_->clear();
+
+    QMap<QString, QString> devices = discovery_->getOnlineDevices();
+    if (devices.isEmpty()) {
+        QAction* emptyAction = new QAction("(暂无设备在线)", sendMenu_);
+        emptyAction->setEnabled(false);
+        sendMenu_->addAction(emptyAction);
+        return;
+    }
+
+    for (auto it = devices.cbegin(); it != devices.cend(); ++it) {
+        QAction* action = new QAction("🖥️ " + it.value(), sendMenu_);
+        action->setData(it.key());  // 把 uid 藏在 data 里
+        connect(action, &QAction::triggered, this, &TrayIcon::onSendToDeviceTriggered);
+        sendMenu_->addAction(action);
+    }
+}
+
+void TrayIcon::onSendToDeviceTriggered()
+{
+    QAction* action = qobject_cast<QAction*>(sender());
+    if (!action) return;
+
+    QString      uid      = action->data().toString();
+    QHostAddress targetIp = discovery_->getDeviceIp(uid);
+    QString      name     = action->text().remove("🖥️ ");
+
+    if (targetIp.isNull()) {
+        QMessageBox::warning(nullptr, "错误", "找不到设备 IP，请稍后重试");
+        return;
+    }
+
+    // 弹出选择对话框，同时支持文件和文件夹
+    QFileDialog dialog(nullptr, "选择要发送给 " + name + " 的文件或文件夹");
+    dialog.setFileMode(QFileDialog::ExistingFiles);  // 可多选文件
+    // 【注】Qt 标准对话框不支持同时选文件+文件夹，用两次弹窗解决
+    QStringList files = dialog.selectedFiles();
+    if (!dialog.exec()) return;
+    files = dialog.selectedFiles();
+
+    if (files.isEmpty()) return;
+
+    qDebug() << "[TrayIcon] 发送" << files.size() << "项 →" << name;
+    transfer_->sendFiles(files, targetIp);
+}
+
+void TrayIcon::onOpenDirectoryTriggered()
+{
+    QDesktopServices::openUrl(QUrl::fromLocalFile(Settings::downloadDirectory()));
+}
+
+void TrayIcon::onRenameDeviceTriggered()
+{
+    bool ok;
+    QString newName = QInputDialog::getText(
+        nullptr,
+        "修改设备名称",
+        "请输入新的设备名称：",
+        QLineEdit::Normal,
+        Settings::deviceName(),
+        &ok
+    );
+    if (ok && !newName.trimmed().isEmpty()) {
+        Settings::setDeviceName(newName.trimmed());
+        trayIcon_->setToolTip("P2P 传书 - " + newName.trimmed());
+        trayIcon_->showMessage("已更新", "设备名称已改为：" + newName.trimmed(),
+                               QSystemTrayIcon::Information, 2000);
+    }
+}
+
+void TrayIcon::onTransferError(const QString& filename, const QString& errorMsg)
+{
+    trayIcon_->showMessage(
+        "传输失败",
+        filename + "\n" + errorMsg,
+        QSystemTrayIcon::Critical,
+        4000
+    );
+}
+
+void TrayIcon::onQuitTriggered()
+{
+    QApplication::quit();
+}

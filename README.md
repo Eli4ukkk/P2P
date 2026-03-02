@@ -1,0 +1,155 @@
+程序启动
+│
+├── DeviceDiscovery::start()
+│       └── udpSocket->bind()
+│       └── timer->start(5000)
+│
+├── FileServer::start()
+│       └── tcpServer->listen(AnyIPv4, 12345)
+│
+└── TrayIcon::show()
+        └── trayIcon->show()
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+【设备发现链路】
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+QTimer::timeout（每5秒）
+        └──→ DeviceDiscovery::sendBroadcast()
+                    └── 遍历所有网卡
+                    └── udpSocket->writeDatagram({uid,name,port}, broadcast, UDP_PORT)
+
+对方机器收到广播
+        └── 对方的 QUdpSocket::readyRead
+                    └──→ 对方的 DeviceDiscovery::solveDatagram()
+                                └── emit 对方的 deviceListUpdated
+                                            └──→ 对方的 TrayIcon::updateDeviceMenu()
+                                                            └── 刷新右键菜单设备列表
+
+本机收到对方广播
+QUdpSocket::readyRead
+        └──→ DeviceDiscovery::solveDatagram()
+                    ├── 新设备 → 存入 onlineDevices_ / deviceNames_
+                    │           ├── emit deviceFound(uid, name, ip, port)  【预留未用】
+                    │           └── emit deviceListUpdated()
+                    │                       └──→ TrayIcon::updateDeviceMenu()
+                    │                                   └── 遍历 discovery_->getOnlineDevices()
+                    │                                   └── 每个设备生成一个 QAction 加入 sendMenu_
+                    │                                   └── connect(action::triggered → onSendToDeviceTriggered)
+                    │
+                    └── 已知设备 → 更新 ip（静默处理）
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+【发送链路】
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+用户右键托盘 → 点击设备名
+QAction::triggered
+        └──→ TrayIcon::onSendToDeviceTriggered()
+                    ├── action->data() 取出 uid
+                    ├── discovery_->getDeviceIp(uid) 查通讯录拿到 ip
+                    ├── QFileDialog 弹出文件选择框
+                    └── transfer_->sendFiles(files, targetIp)
+                                └── sendingFilesQueue_ = files
+                                └── sender_->connectToDevice(ip, 12345)
+                                            └── tcpSocket->connectToHost(ip, 12345)
+                                                        │
+                                            ┌───────────┴───────────┐
+                                     连接成功                    连接失败
+                                            │                       │
+                               QTcpSocket::connected    QTcpSocket::errorOccurred
+                                            │                       │
+                                └──→ FileSender::onConnected()      │
+                                            │           └──→ FileSender::onError()
+                                            │                       └── emit connectionFailed(msg) 【预留未用】
+                                            │
+                                └── emit connectionSuccessful(socket)
+                                            │
+                                └──→ TransferManager::onOutgoingConnectionSuccessful(socket)
+                                            │
+                                            └── 遍历 sendingFilesQueue_，每个文件：
+                                                    │
+                                                    ├── emit transferStarted(filename, fileSize)
+                                                    │           └──→ TransferWindow::showTransferStarted()
+                                                    │                           └── show() 弹出窗口
+                                                    │                           └── 显示文件名和总大小
+                                                    │
+                                                    ├── Packet(Json, {filename,size}).send(socket)
+                                                    │           └── 发包头（告诉对方文件名和大小）
+                                                    │
+                                                    ├── 循环读文件，每次 64KB：
+                                                    │       ├── Packet(Binary, chunk).send(socket)
+                                                    │       └── emit transferProgress(filename, sent, total)
+                                                    │                   └──→ TransferWindow::updateProgress()
+                                                    │                                   └── 更新进度条百分比
+                                                    │
+                                                    └── emit transferFinished(filename)
+                                                                └──→ TransferWindow::showTransferFinished()
+                                                                                └── 显示"✅ 传输完成"
+                                                                                └── 进度条置100%
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+【接收链路】
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+对方发来 TCP 连接请求
+QTcpServer::newConnection
+        └──→ FileServer::solveNewConnection()
+                    └── tcpServer->nextPendingConnection() 拿到 socket
+                    └── emit newConnectionFound(socket)
+                                └──→ TransferManager::onIncomingConnection(socket)
+                                            ├── connect(socket::readyRead    → onReceiverSocketReadyRead)
+                                            └── connect(socket::disconnected → socket::deleteLater)
+
+对方开始发数据
+QTcpSocket::readyRead
+        └──→ TransferManager::onReceiverSocketReadyRead()
+                    └── 循环 Packet::read(socket)
+                                │
+                    ┌───────────┴───────────┐
+               Json Packet             Binary Packet
+                    │                       │
+                    ├── 解析 filename/size   ├── receivingFile_->write(chunk)
+                    ├── 创建本地文件         ├── currentSize_ += 写入字节
+                    ├── emit transferStarted ├── emit transferProgress(filename, current, expected)
+                    │       └──→ TransferWindow│           └──→ TransferWindow::updateProgress()
+                    │       ::showTransferStarted()│                       └── 更新进度条
+                    │           └── 弹出窗口  │
+                    │           └── 显示文件名 └── currentSize_ >= expectedSize_？
+                    │                                   │
+                    │                          ┌────────┴────────┐
+                    │                         是               否（继续等）
+                    │                          │
+                    │                    receivingFile_->close()
+                    │                    emit transferFinished(filename)
+                    │                          └──→ TransferWindow::showTransferFinished()
+                    │                                          └── 显示"✅ 传输完成"
+                    │
+                    └── 数据不完整 → commitTransaction 失败 → 返回 nullptr → 等下次 readyRead
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+【托盘其他操作】
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+QAction::triggered（打开文件夹）
+        └──→ TrayIcon::onOpenDirectoryTriggered()
+                    └── Settings::downloadDirectory() 获取路径
+                    └── QDesktopServices::openUrl() 打开资源管理器
+
+QAction::triggered（修改设备名）
+        └──→ TrayIcon::onRenameDeviceTriggered()
+                    ├── QInputDialog 弹出输入框
+                    ├── Settings::setDeviceName(newName) 持久化保存
+                    └── trayIcon->setToolTip() / showMessage() 更新提示
+
+TransferManager::transferError(filename, msg)
+        └──→ TrayIcon::onTransferError()
+                    └── trayIcon->showMessage() 弹出错误气泡
+
+QAction::triggered（退出）
+        └──→ TrayIcon::onQuitTriggered()
+                    └── QApplication::quit()

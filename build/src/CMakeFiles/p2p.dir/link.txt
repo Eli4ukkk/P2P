@@ -1,0 +1,3 @@
+E:\qt\Tools\CMake_64\bin\cmake.exe -E rm -f CMakeFiles\p2p.dir/objects.a
+E:\qt_5\Tools\mingw810_32\bin\ar.exe qc CMakeFiles\p2p.dir/objects.a @CMakeFiles\p2p.dir\objects1.rsp
+E:\qt_5\Tools\mingw810_32\bin\g++.exe -g -Wl,--whole-archive CMakeFiles\p2p.dir/objects.a -Wl,--no-whole-archive -o p2p.exe -Wl,--out-implib,libp2p.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\p2p.dir\linkLibs.rsp

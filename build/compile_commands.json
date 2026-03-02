@@ -1,0 +1,98 @@
+[
+{
+  "directory": "F:/QtCode/NitroShare/P2P/build/src",
+  "command": "E:\\qt_5\\Tools\\mingw810_32\\bin\\g++.exe -DQT_CONCURRENT_LIB -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_WIDGETS_LIB @CMakeFiles/p2p.dir/includes_CXX.rsp -g -std=gnu++11 -o CMakeFiles\\p2p.dir\\p2p_autogen\\mocs_compilation.cpp.obj -c F:\\QtCode\\NitroShare\\P2P\\build\\src\\p2p_autogen\\mocs_compilation.cpp",
+  "file": "F:/QtCode/NitroShare/P2P/build/src/p2p_autogen/mocs_compilation.cpp",
+  "output": "src/CMakeFiles/p2p.dir/p2p_autogen/mocs_compilation.cpp.obj"
+},
+{
+  "directory": "F:/QtCode/NitroShare/P2P/build/src",
+  "command": "E:\\qt_5\\Tools\\mingw810_32\\bin\\g++.exe -DQT_CONCURRENT_LIB -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_WIDGETS_LIB @CMakeFiles/p2p.dir/includes_CXX.rsp -g -std=gnu++11 -o CMakeFiles\\p2p.dir\\main.cpp.obj -c F:\\QtCode\\NitroShare\\P2P\\src\\main.cpp",
+  "file": "F:/QtCode/NitroShare/P2P/src/main.cpp",
+  "output": "src/CMakeFiles/p2p.dir/main.cpp.obj"
+},
+{
+  "directory": "F:/QtCode/NitroShare/P2P/build/src/protocol",
+  "command": "E:\\qt_5\\Tools\\mingw810_32\\bin\\g++.exe -DQT_CORE_LIB -DQT_NETWORK_LIB @CMakeFiles/protocol_module.dir/includes_CXX.rsp -g -std=gnu++11 -o CMakeFiles\\protocol_module.dir\\protocol_module_autogen\\mocs_compilation.cpp.obj -c F:\\QtCode\\NitroShare\\P2P\\build\\src\\protocol\\protocol_module_autogen\\mocs_compilation.cpp",
+  "file": "F:/QtCode/NitroShare/P2P/build/src/protocol/protocol_module_autogen/mocs_compilation.cpp",
+  "output": "src/protocol/CMakeFiles/protocol_module.dir/protocol_module_autogen/mocs_compilation.cpp.obj"
+},
+{
+  "directory": "F:/QtCode/NitroShare/P2P/build/src/protocol",
+  "command": "E:\\qt_5\\Tools\\mingw810_32\\bin\\g++.exe -DQT_CORE_LIB -DQT_NETWORK_LIB @CMakeFiles/protocol_module.dir/includes_CXX.rsp -g -std=gnu++11 -o CMakeFiles\\protocol_module.dir\\packet.cpp.obj -c F:\\QtCode\\NitroShare\\P2P\\src\\protocol\\packet.cpp",
+  "file": "F:/QtCode/NitroShare/P2P/src/protocol/packet.cpp",
+  "output": "src/protocol/CMakeFiles/protocol_module.dir/packet.cpp.obj"
+},
+{
+  "directory": "F:/QtCode/NitroShare/P2P/build/src/protocol",
+  "command": "E:\\qt_5\\Tools\\mingw810_32\\bin\\g++.exe -DQT_CORE_LIB -DQT_NETWORK_LIB @CMakeFiles/protocol_module.dir/includes_CXX.rsp -g -std=gnu++11 -o CMakeFiles\\protocol_module.dir\\bundle.cpp.obj -c F:\\QtCode\\NitroShare\\P2P\\src\\protocol\\bundle.cpp",
+  "file": "F:/QtCode/NitroShare/P2P/src/protocol/bundle.cpp",
+  "output": "src/protocol/CMakeFiles/protocol_module.dir/bundle.cpp.obj"
+},
+{
+  "directory": "F:/QtCode/NitroShare/P2P/build/src/network",
+  "command": "E:\\qt_5\\Tools\\mingw810_32\\bin\\g++.exe -DQT_CORE_LIB -DQT_NETWORK_LIB @CMakeFiles/network_module.dir/includes_CXX.rsp -g -std=gnu++11 -o CMakeFiles\\network_module.dir\\network_module_autogen\\mocs_compilation.cpp.obj -c F:\\QtCode\\NitroShare\\P2P\\build\\src\\network\\network_module_autogen\\mocs_compilation.cpp",
+  "file": "F:/QtCode/NitroShare/P2P/build/src/network/network_module_autogen/mocs_compilation.cpp",
+  "output": "src/network/CMakeFiles/network_module.dir/network_module_autogen/mocs_compilation.cpp.obj"
+},
+{
+  "directory": "F:/QtCode/NitroShare/P2P/build/src/network",
+  "command": "E:\\qt_5\\Tools\\mingw810_32\\bin\\g++.exe -DQT_CORE_LIB -DQT_NETWORK_LIB @CMakeFiles/network_module.dir/includes_CXX.rsp -g -std=gnu++11 -o CMakeFiles\\network_module.dir\\fileserver.cpp.obj -c F:\\QtCode\\NitroShare\\P2P\\src\\network\\fileserver.cpp",
+  "file": "F:/QtCode/NitroShare/P2P/src/network/fileserver.cpp",
+  "output": "src/network/CMakeFiles/network_module.dir/fileserver.cpp.obj"
+},
+{
+  "directory": "F:/QtCode/NitroShare/P2P/build/src/network",
+  "command": "E:\\qt_5\\Tools\\mingw810_32\\bin\\g++.exe -DQT_CORE_LIB -DQT_NETWORK_LIB @CMakeFiles/network_module.dir/includes_CXX.rsp -g -std=gnu++11 -o CMakeFiles\\network_module.dir\\filesender.cpp.obj -c F:\\QtCode\\NitroShare\\P2P\\src\\network\\filesender.cpp",
+  "file": "F:/QtCode/NitroShare/P2P/src/network/filesender.cpp",
+  "output": "src/network/CMakeFiles/network_module.dir/filesender.cpp.obj"
+},
+{
+  "directory": "F:/QtCode/NitroShare/P2P/build/src/core",
+  "command": "E:\\qt_5\\Tools\\mingw810_32\\bin\\g++.exe -DQT_CONCURRENT_LIB -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_WIDGETS_LIB @CMakeFiles/core_module.dir/includes_CXX.rsp -g -std=gnu++11 -o CMakeFiles\\core_module.dir\\core_module_autogen\\mocs_compilation.cpp.obj -c F:\\QtCode\\NitroShare\\P2P\\build\\src\\core\\core_module_autogen\\mocs_compilation.cpp",
+  "file": "F:/QtCode/NitroShare/P2P/build/src/core/core_module_autogen/mocs_compilation.cpp",
+  "output": "src/core/CMakeFiles/core_module.dir/core_module_autogen/mocs_compilation.cpp.obj"
+},
+{
+  "directory": "F:/QtCode/NitroShare/P2P/build/src/core",
+  "command": "E:\\qt_5\\Tools\\mingw810_32\\bin\\g++.exe -DQT_CONCURRENT_LIB -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_WIDGETS_LIB @CMakeFiles/core_module.dir/includes_CXX.rsp -g -std=gnu++11 -o CMakeFiles\\core_module.dir\\devicediscovery.cpp.obj -c F:\\QtCode\\NitroShare\\P2P\\src\\core\\devicediscovery.cpp",
+  "file": "F:/QtCode/NitroShare/P2P/src/core/devicediscovery.cpp",
+  "output": "src/core/CMakeFiles/core_module.dir/devicediscovery.cpp.obj"
+},
+{
+  "directory": "F:/QtCode/NitroShare/P2P/build/src/core",
+  "command": "E:\\qt_5\\Tools\\mingw810_32\\bin\\g++.exe -DQT_CONCURRENT_LIB -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_WIDGETS_LIB @CMakeFiles/core_module.dir/includes_CXX.rsp -g -std=gnu++11 -o CMakeFiles\\core_module.dir\\settings.cpp.obj -c F:\\QtCode\\NitroShare\\P2P\\src\\core\\settings.cpp",
+  "file": "F:/QtCode/NitroShare/P2P/src/core/settings.cpp",
+  "output": "src/core/CMakeFiles/core_module.dir/settings.cpp.obj"
+},
+{
+  "directory": "F:/QtCode/NitroShare/P2P/build/src/core",
+  "command": "E:\\qt_5\\Tools\\mingw810_32\\bin\\g++.exe -DQT_CONCURRENT_LIB -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_WIDGETS_LIB @CMakeFiles/core_module.dir/includes_CXX.rsp -g -std=gnu++11 -o CMakeFiles\\core_module.dir\\transfermanager.cpp.obj -c F:\\QtCode\\NitroShare\\P2P\\src\\core\\transfermanager.cpp",
+  "file": "F:/QtCode/NitroShare/P2P/src/core/transfermanager.cpp",
+  "output": "src/core/CMakeFiles/core_module.dir/transfermanager.cpp.obj"
+},
+{
+  "directory": "F:/QtCode/NitroShare/P2P/build/src/gui",
+  "command": "E:\\qt_5\\Tools\\mingw810_32\\bin\\g++.exe -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_WIDGETS_LIB @CMakeFiles/gui_module.dir/includes_CXX.rsp -g -std=gnu++11 -o CMakeFiles\\gui_module.dir\\gui_module_autogen\\mocs_compilation.cpp.obj -c F:\\QtCode\\NitroShare\\P2P\\build\\src\\gui\\gui_module_autogen\\mocs_compilation.cpp",
+  "file": "F:/QtCode/NitroShare/P2P/build/src/gui/gui_module_autogen/mocs_compilation.cpp",
+  "output": "src/gui/CMakeFiles/gui_module.dir/gui_module_autogen/mocs_compilation.cpp.obj"
+},
+{
+  "directory": "F:/QtCode/NitroShare/P2P/build/src/gui",
+  "command": "E:\\qt_5\\Tools\\mingw810_32\\bin\\g++.exe -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_WIDGETS_LIB @CMakeFiles/gui_module.dir/includes_CXX.rsp -g -std=gnu++11 -o CMakeFiles\\gui_module.dir\\trayicon.cpp.obj -c F:\\QtCode\\NitroShare\\P2P\\src\\gui\\trayicon.cpp",
+  "file": "F:/QtCode/NitroShare/P2P/src/gui/trayicon.cpp",
+  "output": "src/gui/CMakeFiles/gui_module.dir/trayicon.cpp.obj"
+},
+{
+  "directory": "F:/QtCode/NitroShare/P2P/build/src/gui",
+  "command": "E:\\qt_5\\Tools\\mingw810_32\\bin\\g++.exe -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_WIDGETS_LIB @CMakeFiles/gui_module.dir/includes_CXX.rsp -g -std=gnu++11 -o CMakeFiles\\gui_module.dir\\transferwindow.cpp.obj -c F:\\QtCode\\NitroShare\\P2P\\src\\gui\\transferwindow.cpp",
+  "file": "F:/QtCode/NitroShare/P2P/src/gui/transferwindow.cpp",
+  "output": "src/gui/CMakeFiles/gui_module.dir/transferwindow.cpp.obj"
+},
+{
+  "directory": "F:/QtCode/NitroShare/P2P/build/src/gui",
+  "command": "E:\\qt_5\\Tools\\mingw810_32\\bin\\g++.exe -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_WIDGETS_LIB @CMakeFiles/gui_module.dir/includes_CXX.rsp -g -std=gnu++11 -o CMakeFiles\\gui_module.dir\\settingsdialog.cpp.obj -c F:\\QtCode\\NitroShare\\P2P\\src\\gui\\settingsdialog.cpp",
+  "file": "F:/QtCode/NitroShare/P2P/src/gui/settingsdialog.cpp",
+  "output": "src/gui/CMakeFiles/gui_module.dir/settingsdialog.cpp.obj"
+}
+]

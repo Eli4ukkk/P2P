@@ -1,0 +1,2 @@
+E:\qt_5\Tools\mingw810_32\bin\ar.exe qc libgui_module.a CMakeFiles/gui_module.dir/gui_module_autogen/mocs_compilation.cpp.obj CMakeFiles/gui_module.dir/trayicon.cpp.obj CMakeFiles/gui_module.dir/transferwindow.cpp.obj CMakeFiles/gui_module.dir/settingsdialog.cpp.obj
+E:\qt_5\Tools\mingw810_32\bin\ranlib.exe libgui_module.a
